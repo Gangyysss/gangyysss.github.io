@@ -22,8 +22,8 @@ page_class: services-page
   <li>IEEE Communications Magazine</li>
   <li>Elsevier: Digital Communications and Networks</li>
   <li>Springer Nature: Wireless Networks</li>
-  <li>Springer Nature: Journal of King Saud University Computer and Information Sciences</li>
   <li>Springer Nature: Wireless Personal Communications</li>
+  <li>Springer Nature: Journal of King Saud University Computer and Information Sciences</li>
   <li>Springer Nature: Discover Computing</li>
   <li>Springer Nature: Discover Applied Sciences</li>
 </ul>
