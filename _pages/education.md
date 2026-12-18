@@ -10,7 +10,7 @@ author_profile: true
     <span class="timeline-item__date">Current</span>
     <h2>Ph.D. Student, Information and Communication Engineering</h2>
     <p class="timeline-item__meta">Beijing Institute of Technology · China</p>
-    <p><strong>Supervisor:</strong> Dr. Tianqi Mao</p>
+    <p><strong>Supervisor:</strong> Prof. Tianqi Mao</p>
   </article>
 
   <article class="timeline-item">
