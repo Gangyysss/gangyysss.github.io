@@ -14,6 +14,8 @@ author_profile: true
 
   <li><strong>Excellent Graduate of Beijing</strong> (2026)</li>
 
+  <li>IEEE COMML Exemplary Reviewer (2026)</li>
+
   <li>Outstanding Master's Thesis, Beijing Information Science and Technology University (2026)</li>
 
   <li>Master's Degree with Honors, Beijing Information Science and Technology University (2026)</li>
